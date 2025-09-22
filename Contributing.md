@@ -31,7 +31,7 @@ From root in your nnsight-docs folder, run `uv sync` to set up the required `uv`
 
 You can see your changes live by starting a Python server using `make run`.
 
-To build the documentation locally, run `make bld` from the top directory. This will create a `build/dirhtml` directory containing the generated HTML. This is automatically run and pushed to github pages by the Github Actions, so there is no need to check it it; simply push your changes to main (or make a PR if you prefer).
+To build the documentation locally, run `make bld` from the top directory. This will create a `build/dirhtml` directory containing the generated HTML. This is automatically run and pushed to github pages by the Github Actions, so there is no need to check it in; simply push your changes to main (or make a PR if you prefer).
 
 ## Documentation Configs
 
