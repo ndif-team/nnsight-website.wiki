@@ -1,3 +1,7 @@
+## Git branches
+
+The `docs` branch is the primary branch you will use to develop and update these docs. Do *NOT* commit anything to main that you want to be saved, because it will disappear immediately as soon as anyone pushes to `docs`.
+
 ## File Structure
 
 NNsight uses [Sphinx](https://www.sphinx-doc.org/en/master/faq.html) to create static documentation from .rst (reStructuredText) files. The source documentation is stored within the [nnsight-docs](https://github.com/ndif-team/nnsight-docs) repository. Inside, you'll find:
