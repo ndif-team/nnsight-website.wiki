@@ -1,6 +1,8 @@
-## Git branches
+## Building and publishing
 
-The `docs` branch is the primary branch you will use to develop and update these docs. Do *NOT* commit anything to main that you want to be saved, because it will disappear immediately as soon as anyone pushes to `docs`.
+This website is automatically published to Github pages by the Github Actions, so there is no need to build and publish it locally. However, you may do so if you want to see it in your local environment before publishing ([see instructions](#installing-and-building-documentation))
+
+The `docs` branch is the primary branch, and is the only branch that will be deployed automatically to Github Pages. (`main` is the historical branch that was used to publish before we switched to a new Github actions workflow.)
 
 ## File Structure
 
@@ -35,7 +37,7 @@ From root in your nnsight-docs folder, run `uv sync` to set up the required `uv`
 
 You can see your changes live by starting a Python server using `make run`.
 
-To build the documentation locally, run `make bld` from the top directory. This will create a `build/dirhtml` directory containing the generated HTML. This is automatically run and pushed to github pages by the Github Actions, so there is no need to check it in; simply push your changes to main (or make a PR if you prefer).
+To build the documentation locally, run `make bld` from the top directory. This will create a `build/dirhtml` directory containing the generated HTML. This is automatically run and pushed to github pages by the Github Actions, so there is no need to check it in; simply push your changes to `docs` (or make a PR if you prefer).
 
 ## Documentation Configs
 
